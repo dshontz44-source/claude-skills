@@ -1,0 +1,7 @@
+{
+  "name": "scientific",
+  "description": "Scientific research & bioinformatics toolkit (11 skills).",
+  "version": "1.0.0",
+  "author": { "name": "dshontz44-source" },
+  "keywords": ["science", "research", "bioinformatics", "medical-imaging"]
+}

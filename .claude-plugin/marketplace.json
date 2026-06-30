@@ -1,0 +1,29 @@
+{
+  "name": "claude-skills",
+  "id": "claude-skills",
+  "owner": { "name": "dshontz44-source" },
+  "metadata": {
+    "description": "David's personal Claude Code skills, packaged so they install on any surface (desktop, web, mobile).",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "scientific",
+      "source": "./plugins/scientific",
+      "description": "Scientific research & bioinformatics toolkit: literature review, citation management, PubMed/arXiv/Semantic-Scholar paper lookup, BioPython, NeuroKit2 biosignals, pydicom medical imaging, histolab WSI tiles, clinical reports, scientific schematics, and markitdown document conversion.",
+      "version": "1.0.0",
+      "author": { "name": "dshontz44-source" },
+      "keywords": ["science", "bioinformatics", "research", "literature-review", "medical-imaging", "pubmed"],
+      "category": "research"
+    },
+    {
+      "name": "pinescript",
+      "source": "./plugins/pinescript",
+      "description": "Pine Script v6 development suite for TradingView: developer, debugger, backtester, optimizer, visualizer, publisher, and project manager skills.",
+      "version": "1.0.0",
+      "author": { "name": "dshontz44-source" },
+      "keywords": ["pinescript", "tradingview", "trading", "indicators", "backtesting"],
+      "category": "trading"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "pinescript",
+  "description": "Pine Script v6 development suite for TradingView (7 skills).",
+  "version": "1.0.0",
+  "author": { "name": "dshontz44-source" },
+  "keywords": ["pinescript", "tradingview", "trading"]
+}
